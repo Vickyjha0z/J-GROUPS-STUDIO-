@@ -1,0 +1,11 @@
+.git/
+*.backup
+*.before-*
+index.pre-deploy-backup.html
+assets/SHADOW-EMPIRE-4K.mp4
+assets/SHADOW-EMPIRE-WEB.mp4
+assets/hero-4k-test.mp4
+assets/hero-fixed.mp4
+
+# Local backup files
+*backup*
